@@ -1,0 +1,14 @@
+@use '@shared/styles' as *;
+
+.main-layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px;
+
+  @include responsive(
+    padding,
+    (
+      tablet: 40px 32px,
+    )
+  );
+}

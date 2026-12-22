@@ -1,0 +1,24 @@
+@use '@shared/styles' as *;
+
+.post-list {
+  display: grid;
+  gap: 16px;
+
+  @include responsive(
+    grid-template-columns,
+    (
+      tablet: repeat(2, 1fr),
+      desktop: repeat(3, 1fr),
+    )
+  );
+  @include responsive(
+    gap,
+    (
+      desktop: 24px,
+    )
+  );
+
+  &__card {
+    height: 100%;
+  }
+}

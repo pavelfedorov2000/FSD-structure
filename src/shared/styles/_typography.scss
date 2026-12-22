@@ -1,0 +1,35 @@
+@use 'sass:list';
+@use 'sass:map';
+@use 'sass:meta';
+
+// размер: (font-size, line-height)
+$text-sizes: (
+  s: (
+    14px,
+    20px,
+  ),
+  m: (
+    16px,
+    24px,
+  ),
+  l: (
+    20px,
+    28px,
+  ),
+  xl: (
+    32px,
+    40px,
+  ),
+);
+
+/// @include text(m);
+@mixin text($size) {
+  @if not map.has-key($text-sizes, $size) {
+    @error 'Неизвестный размер текста: #{meta.inspect($size)}';
+  }
+
+  $text: map.get($text-sizes, $size);
+
+  font-size: list.nth($text, 1);
+  line-height: list.nth($text, 2);
+}

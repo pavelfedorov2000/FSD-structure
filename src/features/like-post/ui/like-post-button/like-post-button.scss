@@ -1,0 +1,6 @@
+.like-post-button {
+  &[aria-pressed='true'] {
+    --button-color: var(--color-accent);
+    --button-border-color: var(--color-accent);
+  }
+}

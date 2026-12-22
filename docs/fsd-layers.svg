@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 572" width="900" height="572" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">Слои FSD и направление импортов</title>
+<desc id="d">Сверху вниз: app, pages, widgets, features, entities, shared. Импортировать можно только из слоёв, которые находятся ниже.</desc>
+<defs><marker id="g" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker><marker id="r" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#dc2626"/></marker></defs>
+<rect width="900" height="572" rx="16" fill="#f8fafc"/>
+<text x="450" y="42" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Слой импортирует только то, что ниже него</text>
+<rect x="130" y="68" width="640" height="62" rx="10" fill="#4338ca"/>
+<text x="154" y="106" font-size="20" font-weight="700" fill="#fff">app</text>
+<text x="272" y="105" font-size="16" fill="#fff">Запуск приложения: роутер, лейауты, глобальные стили</text>
+<rect x="130" y="142" width="640" height="62" rx="10" fill="#6d28d9"/>
+<text x="154" y="180" font-size="20" font-weight="700" fill="#fff">pages</text>
+<text x="272" y="179" font-size="16" fill="#fff">Страницы: собирают экран из виджетов и фич</text>
+<rect x="130" y="216" width="640" height="62" rx="10" fill="#a21caf"/>
+<text x="154" y="254" font-size="20" font-weight="700" fill="#fff">widgets</text>
+<text x="272" y="253" font-size="16" fill="#fff">Крупные самостоятельные блоки: шапка, список постов</text>
+<rect x="130" y="290" width="640" height="62" rx="10" fill="#be185d"/>
+<text x="154" y="328" font-size="20" font-weight="700" fill="#fff">features</text>
+<text x="272" y="327" font-size="16" fill="#fff">Действия пользователя: лайкнуть пост, войти</text>
+<rect x="130" y="364" width="640" height="62" rx="10" fill="#b45309"/>
+<text x="154" y="402" font-size="20" font-weight="700" fill="#fff">entities</text>
+<text x="272" y="401" font-size="16" fill="#fff">Бизнес-сущности: пост, пользователь, товар</text>
+<rect x="130" y="438" width="640" height="62" rx="10" fill="#0f766e"/>
+<text x="154" y="476" font-size="20" font-weight="700" fill="#fff">shared</text>
+<text x="272" y="475" font-size="16" fill="#fff">Общий код без бизнес-логики: UI-кит, хуки, утилиты</text>
+<path d="M66 76V486" stroke="#15803d" stroke-width="5" marker-end="url(#g)"/>
+<path d="M834 496V88" stroke="#dc2626" stroke-width="5" stroke-dasharray="10 8" marker-end="url(#r)"/>
+<text x="66" y="524" text-anchor="middle" font-size="15" font-weight="600" fill="#15803d">можно</text>
+<text x="834" y="524" text-anchor="middle" font-size="15" font-weight="600" fill="#dc2626">нельзя</text>
+<text x="450" y="548" text-anchor="middle" font-size="14" fill="#475569">pages, widgets, features, entities делятся на слайсы. Слайсы одного слоя не импортируют друг друга.</text>
+</svg>

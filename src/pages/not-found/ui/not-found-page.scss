@@ -1,0 +1,11 @@
+@use '@shared/styles' as *;
+
+.not-found-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  &__title {
+    @include text(xl);
+  }
+}
